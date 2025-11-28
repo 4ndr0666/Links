@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/4ndr0666/4ndr0site/refs/heads/main/static/links.png"/>
+  <img src="https://raw.githubusercontent.com/4ndr0666/nas/refs/heads/main/images/links.png"/>
 </h1>
 <p align="center">
 Lasciate ogne speranza, voi ch'intrate.
