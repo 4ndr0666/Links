@@ -59,7 +59,7 @@ Lasciate ogne speranza, voi ch'intrate.
 
 - [Openuser JS](https://openuserjs.org/?q=%s) 
 - [Userscript Zone](https://www.userscript.zone/search?l=en_US&source=index&q=%s) 
-- [usersearch.org](https://usersearch.org/) 
+- [UserSearch.com](https://usersearch.com/) 
 - [Privatebin](https://bin.garudalinux.org/) 
 - [Pastebin](https://pastebin.com/) 
 - [LibreY](https://librey.garudalinux.org/) - Metadata search
